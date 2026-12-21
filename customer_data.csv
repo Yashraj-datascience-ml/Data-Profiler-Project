@@ -1,0 +1,11 @@
+CustomerID,Age,Gender,Income,Purchases,Churn
+101,25,Male,25000,5,No
+102,32,Female,35000,8,No
+103,45,Male,50000,12,Yes
+104,28,Female,28000,4,No
+105,35,Male,40000,10,No
+106,50,Female,60000,15,Yes
+107,22,Male,22000,3,No
+108,40,Female,45000,11,No
+109,30,Male,32000,6,Yes
+110,38,Female,48000,9,No
