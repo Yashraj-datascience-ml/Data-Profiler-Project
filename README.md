@@ -155,7 +155,7 @@ The report includes:
 
 ### Automated Data Profiling Report
 
-[📄 View Customer Data Profiling Report](Customer_Profiling_Report.html)
+[📄 View Customer Data Profiling Report](https://yashraj-datascience-ml.github.io/Data-Profiler-Project/Customer_Profiling_Report.html)
 
 ## 🤖 Machine Learning Problem Statement
 
